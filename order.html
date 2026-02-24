@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choco Chip Brownie</title>
+  <link rel="stylesheet" href="./order.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="offer-bar">
+   <marquee behavior="rights" direction="left"> Upto Rs. 200 OFF on the First Order. T&C apply.</marquee>
+  </div>
+  <header class="site-header">
+    <div class="logo">
+      <img src="./sweet delights Logo.png" alt="logo" width="100" height="100">
+    </div>
+    <nav class="nav">
+      <a href="index.html">HOME</a>
+      <a href="about.html">ABOUT US</a>
+      <a href="products.html">PRODUCTS</a>
+      <a href="contact.html">CONTACT </a>
+    </nav>
+    <div class="header-actions">
+      <button class="search-btn">Search</button>
+      <button class="order-btn">Order now</button>
+    </div>
+  </header>
+
+
+  <!-- Product Section -->
+  <div class="product">
+    <img src="./browines.jpg" alt="Chocolate Brownie" width="200" height="200">
+    <div class="info">
+      <h1>Chocolate Brownie</h1>
+      <p class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>    
+         <i class="fa-solid fa-star"></i>   
+         <i class="fa-solid fa-star"></i> 
+         <i class="fa-solid fa-star"></i>  
+         <p>(6 reviews)</p>
+           
+      </p>
+      <p class="price">₹110</p>
+      <a href="#orderForm" class="btn">Buy Now</a>
+    </div>
+  </div>
+
+  <!-- Tabs Navigation -->
+  <nav class="tabs">
+    <a href="#description">DESCRIPTION</a>
+    <a href="#details">DETAILS</a>
+    <a href="#ingredients">INGREDIENTS</a>
+    <a href="#reviews">REVIEWS</a>
+  </nav>
+
+  <!-- Tab Contents -->
+  <div id="description" class="tab-content">
+    <h2>Description</h2>
+    <p>Our classic Chocolate Brownie is a gooey chocolate brownie loaded with dark chocolate chips. 
+       It is a dense fudgy brownie made with pure couverture chocolate, that will simply melt in your mouth.</p>
+    <p><strong>Consumption & Storage:</strong><br>
+       • Consume within 4 days of purchase.<br>
+       • Store at room temperature if cool, refrigerate in summer.</p>
+  </div>
+
+  <div id="details" class="tab-content">
+    <h2>Details</h2>
+    <table>
+      <tr><th>Type</th><td>Egg</td></tr>
+      <tr><th>Weight/Units</th><td>1 pc</td></tr>
+    </table>
+  </div>
+
+  <div id="ingredients" class="tab-content">
+    <h2>Ingredients</h2>
+    <p>Flour, sugar, eggs, cocoa powder, butter, dark chocolate</p>
+    <p><strong>Allergens:</strong> Egg, gluten, dairy, chocolate contains soya</p>
+  </div>
+
+  <div id="reviews" class="tab-content">
+    <h2>Reviews</h2>
+    <p><strong><i class="fa-solid fa-star"></i></strong> 
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+    (6 reviews)</p>
+    <a href="#" class="btn">Write a Review</a>
+  </div>
+
+  <!-- Order Form -->
+  <div id="orderForm" class="form-container">
+    <h2>Place Your Order</h2>
+    <form>
+        <label for="name">Name</label>
+        <input type="text" required>
+
+      <label for="phone">Phone</label>
+      <input type="tel" required>
+
+      <label for="Address"><Address></Address></label>
+      <textarea required></textarea>
+
+      <label for="Quantity">Quantity</label>
+      <input type="number" min="1" value="1" required>
+
+      <button type="submit" class="btn">Submit Order</button>
+    </form>
+  </div>
+
+</body>
+</html>
